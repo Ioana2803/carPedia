@@ -66,7 +66,3 @@ The News page uses [NewsAPI](https://newsapi.org) and needs your own free API ke
 3. Run the site on a local server (for example, VS Code Live Server).
 
 > ⚠️ Never commit your real API key to GitHub.
-
-
-Open `index.html` in your browser.
-> ⚠️ The News page requires a valid API key to function locally.
