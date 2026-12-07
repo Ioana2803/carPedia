@@ -54,10 +54,18 @@ Created as a personal project combining a passion for cars with web development 
 - External News API (local only)
 
 ## 🚀 Run Locally
-```bash
-git clone https://github.com/Ioana2803/carPedia.git
-cd carPedia
-```
+1. Clone the repository:
+   git clone https://github.com/Ioana2803/carPedia.git
+2. Open `index.html` in your browser.
+
+### 📰 News page setup
+The News page uses [NewsAPI](https://newsapi.org) and needs your own free API key.
+1. Create a free account on newsapi.org and copy your key.
+2. Open `assets/js/news.js` and replace `YOUR_API_KEY` with your key:
+   this.apiKey = "YOUR_API_KEY";
+3. Run the site on a local server (for example, VS Code Live Server).
+
+> ⚠️ Never commit your real API key to GitHub.
 Open `index.html` in your browser.
 
 > ⚠️ The News page requires a valid API key to function locally.
