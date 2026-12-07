@@ -1,7 +1,7 @@
 export class NewsView {
     constructor(parentElement) {
         this.parentElement = parentElement;
-        this.apiKey = "e798c4f041404e55b2963fafc24cece9";
+        this.apiKey = "YOUR_API_KEY";
         this.keywords = [
             "cars", "automotive", "car industry", "formula one", "f1", "motorsport", "electric cars", "supercars"
         ];
